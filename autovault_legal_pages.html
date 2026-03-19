@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoVault Legal</title>
+  <style>
+    :root {
+      --bg: #0b0b0d;
+      --panel: #121216;
+      --panel-2: #18181d;
+      --text: #f5f5f7;
+      --muted: #b7b7c2;
+      --accent: #d6a84f;
+      --accent-soft: rgba(214, 168, 79, 0.12);
+      --border: rgba(255,255,255,0.08);
+      --max: 920px;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(214,168,79,0.14), transparent 28%),
+        linear-gradient(180deg, #0a0a0c 0%, #0f0f12 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .wrap {
+      width: min(100% - 32px, var(--max));
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 56px 0 28px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.03);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 18px rgba(214,168,79,0.45);
+    }
+
+    h1 {
+      margin: 18px 0 10px;
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+    }
+
+    .subtitle {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 28px 0 8px;
+    }
+
+    .nav a {
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .nav a.active,
+    .nav a:hover {
+      background: var(--accent-soft);
+      border-color: rgba(214,168,79,0.34);
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      margin: 22px 0;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 3vw, 36px);
+      letter-spacing: -0.02em;
+    }
+
+    h3 {
+      margin: 26px 0 8px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+
+    p { margin: 10px 0; }
+
+    ul {
+      margin: 10px 0 10px 20px;
+      padding: 0;
+    }
+
+    li { margin: 6px 0; }
+
+    .footer {
+      color: var(--muted);
+      text-align: center;
+      padding: 18px 0 46px;
+      font-size: 14px;
+    }
+
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(214,168,79,0.35), transparent);
+      margin: 18px 0 6px;
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding-top: 38px; }
+      .card { padding: 20px; }
+      .subtitle { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>AutoVault by ECLX Systems</span>
+      </div>
+      <h1>Legal Information</h1>
+      <p class="subtitle">
+        Review AutoVault’s Privacy Policy and Terms of Use. These pages are designed to be clean,
+        readable, and ready to publish for your app website and App Store submission.
+      </p>
+      <nav class="nav">
+        <a class="active" href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Use</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="privacy" class="card">
+        <div class="meta">
+          <span><strong>Document:</strong> Privacy Policy</span>
+          <span><strong>Effective Date:</strong> March 2026</span>
+        </div>
+        <h2>Privacy Policy for AutoVault</h2>
+        <p>
+          AutoVault is developed and operated by <strong>ECLX Systems</strong> (“we,” “our,” or “us”).
+          This Privacy Policy explains how we collect, use, and protect your information when you use
+          the AutoVault mobile application and related services.
+        </p>
+
+        <h3>1. Information We Collect</h3>
+        <p>We may collect the following information when you use AutoVault:</p>
+        <ul>
+          <li><strong>Account Information</strong>, such as email and login credentials</li>
+          <li><strong>Vehicle Information</strong>, such as make, model, maintenance logs, and notes</li>
+          <li><strong>Usage Data</strong>, such as app interactions and feature usage</li>
+          <li><strong>Device Information</strong>, such as device type, operating system version, and crash logs</li>
+        </ul>
+
+        <h3>2. How We Use Your Information</h3>
+        <p>We use your information to:</p>
+        <ul>
+          <li>Provide and maintain the app’s functionality</li>
+          <li>Sync and store your vehicle data</li>
+          <li>Improve features and performance</li>
+          <li>Provide customer support</li>
+          <li>Help protect account security</li>
+        </ul>
+        <p>We do not sell your personal information.</p>
+
+        <h3>3. Data Storage and Security</h3>
+        <p>
+          We use industry-standard security measures to protect your data, including encrypted
+          connections and secure storage. While we take reasonable steps to protect your information,
+          no method of transmission over the internet is 100% secure.
+        </p>
+
+        <h3>4. Third-Party Services</h3>
+        <p>We may use third-party services such as:</p>
+        <ul>
+          <li>Payment processors, including Apple In-App Purchases</li>
+          <li>Analytics and crash reporting tools</li>
+        </ul>
+        <p>
+          These services may collect limited data necessary for their functionality.
+        </p>
+
+        <h3>5. Data Retention</h3>
+        <p>
+          We retain your data as long as your account is active. You may request deletion of your
+          account and associated data at any time.
+        </p>
+
+        <h3>6. Your Rights</h3>
+        <p>You may request to:</p>
+        <ul>
+          <li>Access your data</li>
+          <li>Correct inaccurate data</li>
+          <li>Delete your account and data</li>
+        </ul>
+        <p>To make a request, contact us using the email below.</p>
+
+        <h3>7. Children’s Privacy</h3>
+        <p>
+          AutoVault is not intended for individuals under the age of 13. We do not knowingly collect
+          personal information from children.
+        </p>
+
+        <h3>8. Changes to This Policy</h3>
+        <p>
+          We may update this Privacy Policy from time to time. Changes will be posted with an updated
+          effective date.
+        </p>
+
+        <h3>9. Contact Us</h3>
+        <p>
+          If you have questions about this Privacy Policy, contact us at
+          <a href="mailto:support@eclxsystems.com">support@eclxsystems.com</a>.
+        </p>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <section id="terms" class="card">
+        <div class="meta">
+          <span><strong>Document:</strong> Terms of Use</span>
+          <span><strong>Effective Date:</strong> March 2026</span>
+        </div>
+        <h2>Terms of Use for AutoVault</h2>
+        <p>
+          These Terms of Use (“Terms”) govern your use of the AutoVault mobile application operated by
+          <strong>ECLX Systems</strong>. By using AutoVault, you agree to these Terms.
+        </p>
+
+        <h3>1. Use of the App</h3>
+        <p>
+          AutoVault is intended for personal use to track and manage vehicle-related information. You
+          agree not to misuse the app or attempt to interfere with its functionality.
+        </p>
+
+        <h3>2. Accounts</h3>
+        <p>
+          You are responsible for maintaining the confidentiality of your account and for all activities
+          under your account.
+        </p>
+
+        <h3>3. Subscriptions</h3>
+        <p>
+          AutoVault offers auto-renewable subscriptions that provide access to premium features.
+        </p>
+        <ul>
+          <li>Payment will be charged to your Apple ID at confirmation of purchase</li>
+          <li>Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period</li>
+          <li>Your account will be charged for renewal within 24 hours prior to the end of the current period</li>
+          <li>You can manage or cancel subscriptions in your App Store account settings</li>
+        </ul>
+
+        <h3>4. Free Trial</h3>
+        <p>
+          If a free trial is offered, it will automatically convert to a paid subscription unless canceled
+          before the trial period ends.
+        </p>
+
+        <h3>5. Refunds</h3>
+        <p>
+          All purchases are handled by Apple. Refund requests must be made through Apple’s support services.
+        </p>
+
+        <h3>6. Limitation of Liability</h3>
+        <p>
+          AutoVault is provided “as is” without warranties of any kind. We are not responsible for any
+          damages resulting from the use of the app.
+        </p>
+
+        <h3>7. Modifications</h3>
+        <p>
+          We may update or modify the app and these Terms at any time.
+        </p>
+
+        <h3>8. Termination</h3>
+        <p>
+          We reserve the right to suspend or terminate access if these Terms are violated.
+        </p>
+
+        <h3>9. Governing Law</h3>
+        <p>
+          These Terms are governed by applicable laws in your jurisdiction.
+        </p>
+
+        <h3>10. Contact</h3>
+        <p>
+          For questions regarding these Terms, contact
+          <a href="mailto:support@eclxsystems.com">support@eclxsystems.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      © 2026 ECLX Systems. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
